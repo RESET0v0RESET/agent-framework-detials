@@ -1,0 +1,47 @@
+Framework,Reference URL
+LangChain,https://docs.langchain.com/oss/python/langchain/short-term-memory
+LangChain,https://docs.langchain.com/oss/python/langchain/agents
+LangChain,https://docs.langchain.com/oss/python/langchain/tools
+LangChain,https://docs.langchain.com/oss/python/langchain/observability
+LangChain,https://docs.langchain.com/oss/python/langchain/models
+LangGraph,https://docs.langchain.com/oss/python/langgraph/overview
+LangGraph,https://docs.langchain.com/oss/python/langgraph/persistence
+LangGraph,https://github.com/langchain-ai/langgraph/blob/main/libs/prebuilt/langgraph/prebuilt/tool_node.py
+LangGraph,https://docs.langchain.com/langsmith/observability
+CrewAI,https://docs.crewai.com/en/concepts/agents
+CrewAI,https://docs.crewai.com/en/concepts/memory
+CrewAI,https://docs.crewai.com/en/concepts/tools
+CrewAI,https://docs.crewai.com/en/concepts/processes
+CrewAI,https://docs.crewai.com/en/observability/overview
+CrewAI,https://docs.crewai.com/en/concepts/llms
+LlamaIndex,https://developers.llamaindex.ai/python/framework/module_guides/deploying/agents/
+LlamaIndex,https://developers.llamaindex.ai/python/framework/module_guides/deploying/agents/memory/
+LlamaIndex,https://developers.llamaindex.ai/python/framework/module_guides/deploying/agents/tools/
+LlamaIndex,https://developers.llamaindex.ai/python/framework/module_guides/models/llms/
+LlamaIndex,https://developers.llamaindex.ai/python/framework/module_guides/observability/
+AutoGen,https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/agents.html
+AutoGen,https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/termination.html
+AutoGen,https://microsoft.github.io/autogen/stable/reference/python/autogen_core.tools.html
+AutoGen,https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/teams.html
+Haystack,https://docs.haystack.deepset.ai/docs/agent
+Haystack,https://docs.haystack.deepset.ai/docs/tool
+Haystack,https://docs.haystack.deepset.ai/reference/tools-api
+Haystack,https://docs.haystack.deepset.ai/docs/tracing
+Haystack,https://docs.haystack.deepset.ai/docs/generators
+Semantic Kernel,https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/
+Semantic Kernel,https://learn.microsoft.com/en-us/semantic-kernel/concepts/plugins/adding-native-plugins
+Semantic Kernel,https://learn.microsoft.com/en-us/semantic-kernel/concepts/ai-services/chat-completion/chat-history
+Semantic Kernel,https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+Semantic Kernel,https://learn.microsoft.com/en-us/semantic-kernel/concepts/enterprise-readiness/observability/
+CAMEL,https://docs.camel-ai.org/key_modules/agents
+CAMEL,https://docs.camel-ai.org/key_modules/memory
+CAMEL,https://docs.camel-ai.org/key_modules/tools
+CAMEL,https://docs.camel-ai.org/key_modules/models
+CAMEL,https://docs.camel-ai.org/key_modules/societies
+MetaGPT,https://docs.deepwisdom.ai/main/en/guide/tutorials/agent_101.html
+MetaGPT,https://docs.deepwisdom.ai/main/en/guide/tutorials/memory.html
+MetaGPT,https://docs.deepwisdom.ai/main/en/guide/tutorials/create_and_use_tools.html
+MetaGPT,https://docs.deepwisdom.ai/main/en/guide/tutorials/multi_agent_101.html
+AutoGPT,https://docs.agpt.co/platform/building-an-agent/
+AutoGPT,https://docs.agpt.co/platform/new_blocks/
+AutoGPT,https://github.com/Significant-Gravitas/AutoGPT
